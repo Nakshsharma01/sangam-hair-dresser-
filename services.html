@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services & Rates | Sangam Hair Dresser</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0b0c;
+      --card: #151518;
+      --gold: #d4af37;
+      --text: #f5f5f5;
+      --muted: #a1a1aa;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 8%; background: rgba(11,11,12,0.95);
+      border-bottom: 1px solid #222; position: sticky; top: 0; z-index: 100;
+    }
+    .logo { font-family: 'Playfair Display', serif; font-size: 1.6rem; color: var(--gold); letter-spacing: 1px; }
+    nav a { margin-left: 25px; font-size: 0.95rem; color: var(--muted); transition: 0.3s; }
+    nav a:hover, nav a.active { color: var(--gold); }
+
+    .container { padding: 60px 8%; max-width: 1100px; margin: auto; }
+    .page-title { text-align: center; margin-bottom: 50px; }
+    .page-title h1 { font-family: 'Playfair Display', serif; font-size: 2.6rem; color: var(--gold); }
+    .page-title p { color: var(--muted); }
+
+    .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+    .menu-box {
+      background: var(--card); padding: 30px; border-radius: 12px; border: 1px solid #26262a;
+    }
+    .menu-box h2 { font-family: 'Playfair Display', serif; color: var(--gold); margin-bottom: 20px; border-bottom: 1px solid #2a2a2e; padding-bottom: 10px; }
+    .item { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px dashed #2e2e32; font-size: 0.95rem; }
+    .item:last-child { border-bottom: none; }
+    .price { color: var(--gold); font-weight: 600; }
+
+    .cta-box { text-align: center; margin-top: 50px; }
+    .btn {
+      display: inline-block; padding: 14px 35px; background: var(--gold); color: #000;
+      font-weight: 600; border-radius: 30px;
+    }
+
+    footer { text-align: center; padding: 25px; border-top: 1px solid #222; color: var(--muted); font-size: 0.9rem; margin-top: 40px; }
+    @media (max-width: 600px) {
+      header { flex-direction: column; gap: 12px; }
+      nav a { margin: 0 10px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Sangam Hair Dresser</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html" class="active">Services & Rates</a>
+      <a href="contact.html">Book Now</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="page-title">
+      <h1>Services & Rate Card</h1>
+      <p>Transparent pricing with zero hidden charges.</p>
+    </div>
+
+    <div class="menu-grid">
+      <div class="menu-box">
+        <h2>Men's Grooming</h2>
+        <div class="item"><span>Precision Haircut & Wash</span><span class="price">₹299</span></div>
+        <div class="item"><span>Beard Trim & Shape</span><span class="price">₹199</span></div>
+        <div class="item"><span>Hair Color (Ammonia-Free)</span><span class="price">₹699</span></div>
+        <div class="item"><span>De-Tan & Cleanup</span><span class="price">₹599</span></div>
+        <div class="item"><span>Groom Makeover Package</span><span class="price">₹4,999</span></div>
+      </div>
+
+      <div class="menu-box">
+        <h2>Women's Hair & Skin</h2>
+        <div class="item"><span>Advance Layer / Step Cut</span><span class="price">₹499</span></div>
+        <div class="item"><span>Keratin / Smoothening</span><span class="price">₹2,999</span></div>
+        <div class="item"><span>O3+ Bridal Glow Facial</span><span class="price">₹1,499</span></div>
+        <div class="item"><span>Full Arms & Legs Waxing</span><span class="price">₹699</span></div>
+        <div class="item"><span>Party Makeup (HD)</span><span class="price">₹2,499</span></div>
+      </div>
+    </div>
+
+    <div class="cta-box">
+      <a href="https://wa.me/919876543210?text=Hi%20Aurelia%20Studio,%20I%20saw%20your%20rate%20card%20and%20want%20to%20book%20an%20appointment." class="btn">
+        Book Any Service on WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 Sangam Hair Dresser (Demo Website) | Call / WhatsApp: +91 98765 43210
+  </footer>
+
+</body>
+</html>

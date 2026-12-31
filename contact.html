@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Appointment | Sangam Hair Dresser</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0b0c;
+      --card: #151518;
+      --gold: #d4af37;
+      --text: #f5f5f5;
+      --muted: #a1a1aa;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 8%; background: rgba(11,11,12,0.95);
+      border-bottom: 1px solid #222; position: sticky; top: 0; z-index: 100;
+    }
+    .logo { font-family: 'Playfair Display', serif; font-size: 1.6rem; color: var(--gold); letter-spacing: 1px; }
+    nav a { margin-left: 25px; font-size: 0.95rem; color: var(--muted); transition: 0.3s; }
+    nav a:hover, nav a.active { color: var(--gold); }
+
+    .container { padding: 60px 8%; max-width: 1000px; margin: auto; }
+    .page-title { text-align: center; margin-bottom: 40px; }
+    .page-title h1 { font-family: 'Playfair Display', serif; font-size: 2.6rem; color: var(--gold); }
+
+    .booking-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+    .box { background: var(--card); padding: 30px; border-radius: 12px; border: 1px solid #26262a; }
+    .box h3 { color: var(--gold); margin-bottom: 15px; }
+    .box p { color: var(--muted); margin-bottom: 12px; font-size: 0.95rem; }
+
+    input, select {
+      width: 100%; padding: 12px; margin-bottom: 15px;
+      background: #0b0b0c; border: 1px solid #333; color: #fff; border-radius: 6px;
+    }
+    button {
+      width: 100%; padding: 14px; background: var(--gold); color: #000;
+      font-weight: 600; border: none; border-radius: 6px; cursor: pointer; font-size: 1rem;
+    }
+    button:hover { background: #e8c95a; }
+
+    footer { text-align: center; padding: 25px; border-top: 1px solid #222; color: var(--muted); font-size: 0.9rem; margin-top: 40px; }
+    @media (max-width: 600px) {
+      header { flex-direction: column; gap: 12px; }
+      nav a { margin: 0 10px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Sangam Hair Dresser</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services & Rates</a>
+      <a href="contact.html" class="active">Book Now</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="page-title">
+      <h1>Book Your Slot</h1>
+    </div>
+
+    <div class="booking-grid">
+      <div class="box">
+        <h3>Salon Details</h3>
+        <p><strong>Phone / WhatsApp:</strong> +91 98765 43210</p>
+        <p><strong>Timings:</strong> 10:00 AM – 9:30 PM (Open All Days)</p>
+        <p><strong>Location:</strong> Main Market Road, New Delhi (Demo Address)</p>
+        <p style="margin-top: 20px; color: #fff;">Skip the waiting queue—reserve your slot directly on WhatsApp in 10 seconds.</p>
+      </div>
+
+      <div class="box">
+        <h3>Instant WhatsApp Booking</h3>
+        <form onsubmit="sendToWhatsApp(event)">
+          <input type="text" id="name" placeholder="Your Name" required />
+          <select id="service" required>
+            <option value="">Select Service</option>
+            <option value="Men's Haircut / Beard">Men's Haircut / Beard</option>
+            <option value="Women's Haircut / Styling">Women's Haircut / Styling</option>
+            <option value="Facial / Skin Glow">Facial / Skin Glow</option>
+            <option value="Keratin / Smoothening">Keratin / Smoothening</option>
+            <option value="Bridal / Groom Makeup">Bridal / Groom Makeup</option>
+          </select>
+          <input type="date" id="date" required />
+          <button type="submit">Confirm Slot on WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 Sangam Hair Dresser (Demo Website) | Call / WhatsApp: +91 98765 43210
+  </footer>
+
+  <script>
+    function sendToWhatsApp(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const service = document.getElementById('service').value;
+      const date = document.getElementById('date').value;
+      const msg = `Hi Sangam Hair Dresser! I want to book an appointment.%0AName: ${name}%0AService: ${service}%0APreferred Date: ${date}`;
+      window.open(`https://wa.me/919876543210?text=${msg}`, '_blank');
+    }
+  </script>
+
+</body>
+</html>
